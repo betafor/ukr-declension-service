@@ -9,7 +9,7 @@ app = FastAPI(
         "ПІБ (з урахуванием статі), посад та підрозділів українською мовою."
     ),
     swagger_ui_parameters={"defaultModelExpandDepth": 3, "displaySchemaPropertiesChoices": True},
-    version="1.0.4"
+    version="1.0.5"
 )
 
 
